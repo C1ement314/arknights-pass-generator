@@ -1,5 +1,5 @@
 // ============================================================================
-// 明日方舟通行证生成器 (hkrstudio) - 交互控制、职业/自定义徽标与双格式导出逻辑
+// 明日方舟通行证生成器 (HKR Studio) - 交互控制、职业/自定义徽标与双格式导出逻辑
 // ============================================================================
 
 (function () {
@@ -31,7 +31,7 @@
         division: firstChar.passDefaults.division,
         serial: firstChar.passDefaults.serial,
         quote: firstChar.passDefaults.quote,
-        qrText: firstChar.passDefaults.qrText || "https://hkrstudio.pages.dev",
+        qrText: firstChar.passDefaults.qrText || "https://c1ement314.github.io/arknights-pass-generator/",
         showPassQr: false
       },
       badge: {
@@ -45,7 +45,7 @@
         department: firstChar.badgeDefaults.department,
         staffId: firstChar.badgeDefaults.staffId,
         motto: firstChar.badgeDefaults.motto,
-        qrText: firstChar.badgeDefaults.qrText || "https://hkrstudio.pages.dev"
+        qrText: firstChar.badgeDefaults.qrText || "https://c1ement314.github.io/arknights-pass-generator/"
       }
     };
   }
@@ -464,7 +464,7 @@
 
     const dataUrl = offscreen.toDataURL("image/png");
     const link = document.createElement("a");
-    const prefix = state.mode === "pass" ? `hkrstudio_pass_${state.pass.charName}` : `hkrstudio_badge_${state.badge.name}`;
+    const prefix = state.mode === "pass" ? `HKR_Studio_pass_${state.pass.charName}` : `HKR_Studio_badge_${state.badge.name}`;
     const dpi = mult * 300;
     const suffix = isPrint ? `${dpi}dpi_print_bleed` : `digital_${mult}x`;
     link.download = `${prefix}_${suffix}.png`;

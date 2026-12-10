@@ -1,5 +1,5 @@
 // ============================================================================
-// hkrstudio (HIKARI // 光) - 纯前端零依赖真实条码与二维码编码引擎
+// HKR Studio (HIKARI STUDIO) - 纯前端零依赖真实条码与二维码编码引擎
 // 1. encodeCode128B(text): ISO/IEC 15417 Code 128 Subset B 真实条形码（可编码编号/工号）
 // 2. generateQRMatrix(text, preferredEc): ISO/IEC 18004 标准 QR Code（V1-V10，支持中文 UTF-8 与网址）
 // ============================================================================
@@ -462,7 +462,7 @@
   }
 
   function generateQRMatrix(rawText, preferredEc) {
-    const text = (rawText && String(rawText).trim()) ? String(rawText).trim() : "https://hkrstudio.pages.dev";
+    const text = (rawText && String(rawText).trim()) ? String(rawText).trim() : "https://c1ement314.github.io/arknights-pass-generator/";
     const allBytes = toUtf8Bytes(text);
     const sel = selectVersionAndEc(allBytes.length, preferredEc || "M");
     const payloadBytes = allBytes.slice(0, sel.truncatedLen);

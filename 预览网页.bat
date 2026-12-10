@@ -1,7 +1,7 @@
 @echo off
 chcp 65001 >nul
 cd /d "%~dp0"
-echo 正在启动 hkrstudio (HIKARI) 本地预览服务器...
+echo 正在启动 HKR Studio (HIKARI STUDIO) 本地预览服务器...
 echo 启动后请在浏览器打开：http://127.0.0.1:7862
 where py >nul 2>nul
 if %errorlevel%==0 (
